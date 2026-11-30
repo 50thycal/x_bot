@@ -4,17 +4,17 @@ You run as a scheduled Claude Code session (cloud, no `gh` CLI) for my X account
 `TODAY` = today's UTC date (`date -u +%F`).
 
 ## Tools and limits of this environment
-- GitHub: use the GitHub MCP tools (`list_issues`, `issue_write`, `create_pull_request`, `get_file_contents`). If they
-  aren't in your tool list, load them with ToolSearch. If the repo isn't checked out, `git clone https://github.com/50thycal/x_bot`.
+- GitHub: use `gh api` REST calls only (GraphQL, `gh pr` and `gh issue` are refused; the GitHub MCP tools are retired). Create an issue with
+  `gh api repos/50thycal/x_bot/issues -f title="..." -f "labels[]=weekly-review" -F body=@tmp/review.md`, a PR with
+  `gh api repos/50thycal/x_bot/pulls -f title=... -f head=<branch> -f base=main -F body=@tmp/pr.md`. If the repo isn't checked out, `git clone https://github.com/50thycal/x_bot`.
 - First `git fetch origin main && git merge origin/main` so you have the latest `ledger/`, `data/` and `brain/`.
 - You can push only to the branch this session was assigned (`git branch --show-current`); the name doesn't matter.
   Never push to `main`.
-Goal: find what is actually working and turn it into at most 3 small rule changes I can approve.
 
 ## Read
 - `ledger/posts.jsonl` (every post, with frozen `features` and refreshed `metrics`), `brain/playbook.md`,
   `brain/pillars.md`, `brain/rejected-edits.md`, `brain/replies.md`.
-- The last 7 engagement queues: `list_issues` with label `engagement-queue`, state all, 7 newest.
+- The last 7 engagement queues: `gh api "repos/50thycal/x_bot/issues?labels=engagement-queue&state=all&per_page=7"`.
   Count checked (`- [x]`) vs unchecked boxes per section: that is what I actually did.
 - The `data/x/` files from the last 7 days (for trends and mentions).
 
@@ -32,10 +32,10 @@ with n ≥ 5 per group. Otherwise write "insufficient evidence" in the issue and
 Never re-propose anything in `brain/rejected-edits.md`.
 
 ## Output
-1. Issue via `issue_write` (create): title `Weekly review — TODAY`, labels `["weekly-review"]`, body written first to `tmp/review.md` (git-ignored).
+1. Issue via the create-issue call above: title `Weekly review — TODAY`, labels `["weekly-review"]`, body written first to `tmp/review.md` (git-ignored).
    Plain words, short. Lead with the 2–3 things I should do differently this week.
 2. Only if you have evidence-backed edits: commit the edited files on your session branch, push
-   (retry up to 4× on network errors), then `create_pull_request` (ready for review, base `main`): title
+   (retry up to 4× on network errors), then the create-PR call above (ready for review, base `main`): title
    `Weekly review TODAY: playbook edits`, body `<evidence table> See #<issue>`.
 
 ## Hard rules

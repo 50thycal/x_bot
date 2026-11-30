@@ -20,6 +20,11 @@ class ValidateTest(unittest.TestCase):
             self.assertIn("only 60 min", errs)
             self.assertIn("in the past", errs)
 
+    def test_held_draft_may_be_in_the_past(self):
+        with tempfile.TemporaryDirectory() as t:
+            held = make_draft(Path(t), "held", "2026-11-19T14:00:00Z", hold="true")
+            self.assertEqual(validate.validate_all(NOW, CFG, [held], []), [])
+
     def test_clean_schedule_and_daily_cap(self):
         with tempfile.TemporaryDirectory() as t:
             tmp = Path(t)

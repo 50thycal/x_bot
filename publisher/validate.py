@@ -33,7 +33,7 @@ def validate_all(now: dt.datetime, cfg: dict, drafts: list[xbot.Draft], ledger: 
             t = d.scheduled_at
         except (KeyError, ValueError):
             continue
-        if t < now - dt.timedelta(minutes=cfg["max_lateness_minutes"]) and d.id not in posted_ids:
+        if t < now - dt.timedelta(minutes=cfg["max_lateness_minutes"]) and d.id not in posted_ids and not d.hold:
             errs.append(f"{name}: scheduled_at {xbot.iso(t)} is in the past and would be skipped as stale")
         if not d.hold:
             slots.append((t, name))
