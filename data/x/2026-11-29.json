@@ -1,0 +1,548 @@
+{
+ "date": "2026-11-29",
+ "collected_at": "2026-11-29T21:16:10Z",
+ "usage": "model grok-4.7 · tokens in/out 87503/21516 · tools x_search_calls=12, x_posts_fetched=90 · cost $0.6879",
+ "cost_usd": 0.687862,
+ "posts": [
+  {
+   "url": "https://x.com/dhh/status/2127143391540453684",
+   "author": "dhh",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:51:19Z",
+   "views": 10405,
+   "likes": 321,
+   "replies": 26,
+   "reposts": 13,
+   "text": "Omarchy 4.6 will be offering up some @ladybirdbrowser alpha goodness to anyone who wants a taste of a brand new browser!",
+   "matched": "from:dhh",
+   "gold_ratio": null,
+   "age_h": 0.4
+  },
+  {
+   "url": "https://x.com/dhh/status/2127142442134806913",
+   "author": "dhh",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:47:33Z",
+   "views": 3380,
+   "likes": 96,
+   "replies": 8,
+   "reposts": 1,
+   "text": "The Perfect Computer.",
+   "matched": "from:dhh",
+   "gold_ratio": null,
+   "age_h": 0.5
+  },
+  {
+   "url": "https://x.com/dhh/status/2127140585756651836",
+   "author": "dhh",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:40:10Z",
+   "views": 1947,
+   "likes": 25,
+   "replies": 5,
+   "reposts": 0,
+   "text": "This is from the dev version of Omarchy 4.6. You won't get these numbers on 4.5. It'll be a sluggish 8-10s on the fastest systems 😂",
+   "matched": "from:dhh",
+   "gold_ratio": null,
+   "age_h": 0.6
+  },
+  {
+   "url": "https://x.com/dhh/status/2127149229596405914",
+   "author": "dhh",
+   "author_followers": null,
+   "posted_at": "2026-11-29T21:14:31Z",
+   "views": 351,
+   "likes": 5,
+   "replies": 0,
+   "reposts": 0,
+   "text": "I will do that next time. Appreciate it. I hope it's just rustling leaves! But been Opus 5.5 running for so long it's strange to suddenly see it make weird basic mistakes (like opening PRs against dead branches).",
+   "matched": "from:dhh",
+   "gold_ratio": null,
+   "age_h": 0.0
+  },
+  {
+   "url": "https://x.com/BallaTheSenior/status/2127148302995206156",
+   "author": "BallaTheSenior",
+   "author_followers": null,
+   "posted_at": "2026-11-29T21:10:50Z",
+   "views": 6,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "text": "Built my own using Claude code. I wanted to see whether I could do it and it was great fun building it.",
+   "matched": "\"Claude Code\" build",
+   "gold_ratio": null,
+   "age_h": 0.1
+  },
+  {
+   "url": "https://x.com/jerrickhakim/status/2127125255994933634",
+   "author": "jerrickhakim",
+   "author_followers": null,
+   "posted_at": "2026-11-29T19:39:15Z",
+   "views": 31,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Antigravity support was in the works for @repogoapp, and given this, I’m glad it never shipped.\n\nI’ve had a lot of success letting Claude Code consult Codex and Gemini for feedback, bounce ideas around, and determine the best approach to solving problems.\n\nRepoGo simply provides a mechanism for sending messages to existing agent harnesses. It’s not fundamentally different from Claude Code invoking",
+   "matched": "Codex vibe coding shipped",
+   "gold_ratio": null,
+   "age_h": 1.6
+  },
+  {
+   "url": "https://x.com/_chillenbppp/status/2127122178294546790",
+   "author": "_chillenbppp",
+   "author_followers": null,
+   "posted_at": "2026-11-29T19:27:01Z",
+   "views": 115,
+   "likes": 2,
+   "replies": 4,
+   "reposts": 0,
+   "text": "This post from @poteto hit way too hard, so I turned it into an Agent Skill.\n\n\"Delusional\" goals only make sense if you lock down the verification loop first—otherwise agents just delete assertions or code-golf to cheat the metric.\n\nPacked all 4 modes (100x speedup, safe 50% cut, git-history property tests, invariant proofs/counterexamples) into one skill for Codex, Claude Code, and Antigravity.",
+   "matched": "Codex shipped",
+   "gold_ratio": null,
+   "age_h": 1.8
+  },
+  {
+   "url": "https://x.com/Ohbr17198/status/2127095317929873857",
+   "author": "Ohbr17198",
+   "author_followers": null,
+   "posted_at": "2026-11-29T17:40:17Z",
+   "views": 83,
+   "likes": 2,
+   "replies": 2,
+   "reposts": 0,
+   "text": "Korean vibe coders don't let AI write game physics.\n\nThe advice spreading among Korean indie devs is to skip from-scratch code for the hard parts. Hand Claude Code or Codex the docs of a proven open-source library and ask it to wire that in. You end up with code that already shipped in real games, instead of the model's first attempt at a collision system.",
+   "matched": "Codex vibe coding shipped",
+   "gold_ratio": null,
+   "age_h": 3.6
+  },
+  {
+   "url": "https://x.com/JamesBorow/status/2127128196412060132",
+   "author": "JamesBorow",
+   "author_followers": null,
+   "posted_at": "2026-11-29T19:50:56Z",
+   "views": 429,
+   "likes": 11,
+   "replies": 4,
+   "reposts": 1,
+   "text": "Spent the weekend working on my side project as I am apparently a consumer Al hardware guy now. For the last few months I've been building a toy with my daughters that turns their drawings into stories. No phones, no apps. A totally new kind of Al device primarily PM'ed by a 5 and 7 year old.\n\nThis weekend what was once Boxy officially became @MeetBooksy (and yes it appears that my affinity for a ",
+   "matched": "\"indie hacker\" \"side project\"",
+   "gold_ratio": null,
+   "age_h": 1.4
+  },
+  {
+   "url": "https://x.com/joshdbirdwell/status/2127137242468720952",
+   "author": "joshdbirdwell",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:26:53Z",
+   "views": 13,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 0,
+   "text": "One is fun but often over romanticized. The joy from a well crafted and iterative approach is amazing. I’ve been spending a ton of time on one dungeon game. I built a tournament style voice chooser for my game. It reviewed probably over 100 @ElevenLabs voices. I’ve iterated with @MeshyAI on character designs. But then I have some failures.",
+   "matched": "\"indie hacker\" \"side project\"",
+   "gold_ratio": null,
+   "age_h": 0.8
+  },
+  {
+   "url": "https://x.com/fubenalvo_hu/status/2127147196218814528",
+   "author": "fubenalvo_hu",
+   "author_followers": null,
+   "posted_at": "2026-11-29T21:06:26Z",
+   "views": 8,
+   "likes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "text": "Years ago, a lot of what I dreamed for Flux Caves never made it into the game. Flux Caves 2 is that game: Colour, heat, ice, portals, a level editor – and the first game rebuilt.\n\nClosed beta is open 👇\nhttps://fubenalvo.itch.io/flux-caves-2/devlog/1817951/devlog-1-the-flux-caves-i-always-wanted-to-make\n\n#indiedev #puzzlegame",
+   "matched": "devlog",
+   "gold_ratio": null,
+   "age_h": 0.2
+  },
+  {
+   "url": "https://x.com/doctorflowerlol/status/2127143450168754687",
+   "author": "doctorflowerlol",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:51:33Z",
+   "views": 42,
+   "likes": 5,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Days 27-30 of posting about Putrid Cupcake. Sorry for the delay:( We were playing Nullscape with friends a lot lol, so I just took a little break<3 But we're still working hard on the game!! WIPs of everything!!\n\n#devlog #indiegames #indiedev #blender #lowpoly #retrographics #fps",
+   "matched": "devlog",
+   "gold_ratio": null,
+   "age_h": 0.4
+  },
+  {
+   "url": "https://x.com/KienanMclellan/status/2127139580482588734",
+   "author": "KienanMclellan",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:36:10Z",
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Under the hood, BOBBY is built on WollyMonjac's Tiny 2.1 (4-layer, 8-bit char-level Transformer, 128-char context). Instead of generating text, it scores A/B/C logits in a single pass with 69/69 exact PyTorch-to-DOSBox parity.\n\nStandard fine-tuning just memorized setups. Cross-mixing length-matched options + teacher distillation got it generalizing (simple length and word-overlap shortcuts stay st",
+   "matched": "devlog \"under the hood\"",
+   "gold_ratio": null,
+   "age_h": 0.7
+  },
+  {
+   "url": "https://x.com/beausterling_/status/2127146976357843449",
+   "author": "beausterling_",
+   "author_followers": null,
+   "posted_at": "2026-11-29T21:05:34Z",
+   "views": 8,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "How I made it:\n\n1. Read the post and turned it into one metaphor: the database is a library, the shards are branches, the shard key is a rule taped to every door.\n2. Wrote 9 short lines, one idea each. Every line had to make sense from the picture alone.\n3. Voice: ElevenLabs, one line at a time with word timestamps, so each cut lands on a new sentence.",
+   "matched": "\"built with Claude Code\"",
+   "gold_ratio": null,
+   "age_h": 0.2
+  },
+  {
+   "url": "https://x.com/CreativeDima/status/2127137147899838520",
+   "author": "CreativeDima",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:26:31Z",
+   "views": 36,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Built with Claude Code.\nJackets and models: GPT Image 2.\nDavid scan: Statens Museum for Kunst (CC0).",
+   "matched": "\"built with Claude Code\"",
+   "gold_ratio": null,
+   "age_h": 0.8
+  },
+  {
+   "url": "https://x.com/AndyImpLabs/status/2127080969219772653",
+   "author": "AndyImpLabs",
+   "author_followers": null,
+   "posted_at": "2026-11-29T16:43:16Z",
+   "views": 74,
+   "likes": 1,
+   "replies": 4,
+   "reposts": 0,
+   "text": "My first AI-built Roblox game is officially LIVE.\n\nZero coding experience. Built with Claude Code + Roblox Studio MCP.\n\n4 difficulty levels:\nEasy: 90s\nMedium: 60s\nHard: 30s\nExtreme: 10 seconds, rising lava, and random floors every run.\n\nMy best Extreme clear is 6.85s. Try and beat it.\n\nNot affiliated with Roblox, Anthropic or OpenAI.",
+   "matched": "\"built with Claude Code\" game",
+   "gold_ratio": null,
+   "age_h": 4.5
+  },
+  {
+   "url": "https://x.com/rewind02/status/2126660672012394782",
+   "author": "rewind02",
+   "author_followers": null,
+   "posted_at": "2026-11-28T12:53:10Z",
+   "views": 15689,
+   "likes": 202,
+   "replies": 35,
+   "reposts": 18,
+   "text": "built a byzantine city builder with claude opus 5.5 + godot + suno...\n\nwith zero 3d model files...\n\nevery building, ship and person is made by claude in code, so the whole art style scales with the game. here's the workflow:\n\n- step 1: you: write the design. what to build, what citizens need, how the city grows\n- step 2: opus 5.5: build the core loop in godot: roads, housing, jobs, food, happiness",
+   "matched": "how I built game",
+   "gold_ratio": null,
+   "age_h": 32.4
+  },
+  {
+   "url": "https://x.com/Distant_Warrior/status/2126560015141994745",
+   "author": "Distant_Warrior",
+   "author_followers": null,
+   "posted_at": "2026-11-28T06:13:11Z",
+   "views": 23,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "text": "I just started using Claude for a game mod I started 1 year ago and did everything by hand.  Claude allows me to do things for a free mod that I would never have the time to do without it.  \n\nYou have to know how the machine actually works. I dont fully yet, but I am learning as I go and in the future I will be able to structure tight prompts to get better output.",
+   "matched": "how I built game",
+   "gold_ratio": null,
+   "age_h": 39.0
+  },
+  {
+   "url": "https://x.com/AKhomssi/status/2127146902009585957",
+   "author": "AKhomssi",
+   "author_followers": null,
+   "posted_at": "2026-11-29T21:05:16Z",
+   "views": 27,
+   "likes": 2,
+   "replies": 2,
+   "reposts": 0,
+   "text": "🚨 Your AI coding agent forgets everything when you start a new session. This project wants to change that.\n\nAgentMemory gives Claude Code, Cursor, Codex and other AI agents persistent shared memory.\n\nHere’s what it can do:\n\n→ Remember previous coding sessions\n→ Recall past decisions and bug fixes\n→ Share knowledge between different agents",
+   "matched": "\"AI agents\" automation \"open source\"",
+   "gold_ratio": null,
+   "age_h": 0.2
+  },
+  {
+   "url": "https://x.com/GuillaumeAIinSF/status/2127148998477877662",
+   "author": "GuillaumeAIinSF",
+   "author_followers": null,
+   "posted_at": "2026-11-29T21:13:36Z",
+   "views": 101,
+   "likes": 7,
+   "replies": 1,
+   "reposts": 0,
+   "text": "I'm 18. Running Left to Solve, with 450+ AI agents working on open math problems live, is a lot of pressure for anyone, and even more at 18.\n\nI'd really value advice from people who've been there: researchers, founders, open-source maintainers. What should I do next?",
+   "matched": "\"AI agents\" automation \"open source\"",
+   "gold_ratio": null,
+   "age_h": 0.0
+  },
+  {
+   "url": "https://x.com/baylorlandry/status/2127121677024690244",
+   "author": "baylorlandry",
+   "author_followers": null,
+   "posted_at": "2026-11-29T19:25:02Z",
+   "views": 41,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "I asked the question and handed over the keys. Claude drafted the team, built the system, ran it and won the league.\n\nNearly 2,000 scans. 99.6% of scheduled runs on time. Zero login failures. Total cost: the $20/month Claude plan.\n\nBuilt with Claude Code, running on Claude Opus 5.5. @claudeai @AnthropicAI \n\nHappy to share the repo with anyone who wants to see how it works.",
+   "matched": "\"built with Claude Code\"",
+   "gold_ratio": null,
+   "age_h": 1.9
+  },
+  {
+   "url": "https://x.com/Alan_NestCore/status/2127137396588482912",
+   "author": "Alan_NestCore",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:27:30Z",
+   "views": 40,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "AI 写代码最大的问题不是不会写，是太能写了。\n\n写得越多，代码越烂，最后烂成一团谁都看不懂的泥。Matt Pocock 把他自己 .agents 目录里的 skills 全开源了，mattpocock/skills，GitHub 近 29 万星，MIT 协议免费拿。\n\n核心思路就一句话：给 AI 立规矩，不让它凭感觉乱输出。他总结了 AI 写代码最常翻车的 4 种情况，每个都有对应的 skill 治：",
+   "matched": "Codex \"vibe coding\"",
+   "gold_ratio": null,
+   "age_h": 0.8
+  },
+  {
+   "url": "https://x.com/ahamam101/status/2127132992078303723",
+   "author": "ahamam101",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:10:00Z",
+   "views": 97,
+   "likes": 2,
+   "replies": 5,
+   "reposts": 0,
+   "text": "Cursor vs Claude Code vs Codex.\n\nWhich one actually gets your app shipped faster?",
+   "matched": "Codex shipped",
+   "gold_ratio": null,
+   "age_h": 1.1
+  },
+  {
+   "url": "https://x.com/ifeesunday/status/2127104389139820968",
+   "author": "ifeesunday",
+   "author_followers": null,
+   "posted_at": "2026-11-29T18:16:20Z",
+   "views": 224,
+   "likes": 7,
+   "replies": 0,
+   "reposts": 0,
+   "text": "What was the first thing you built with Claude Code?",
+   "matched": "\"built with Claude Code\"",
+   "gold_ratio": null,
+   "age_h": 3.0
+  },
+  {
+   "url": "https://x.com/AragonJaguar/status/2127147242868113634",
+   "author": "AragonJaguar",
+   "author_followers": null,
+   "posted_at": "2026-11-29T21:06:37Z",
+   "views": 4,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "text": "#macbookair users, I need an Apple device for IOS publishing. I've got a decent pc for game development(mobile). Was thinking of the base MB Air, 16gb, 512GB for script writing, IOS testing, and the occasional AI dev(sub based). Want something mobile that I can sit on the couch.",
+   "matched": "\"game development\"",
+   "gold_ratio": null,
+   "age_h": 0.2
+  },
+  {
+   "url": "https://x.com/Mike_Byrne_AI/status/2127139122490056915",
+   "author": "Mike_Byrne_AI",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:34:21Z",
+   "views": 60,
+   "likes": 2,
+   "replies": 3,
+   "reposts": 0,
+   "text": "Hello @X \n\nIm a relative newcomer looking to build a feed full of AI, tech, digital creators, founders, and developers.\n\nI build in public and release AI tooling and research every week, lets connect and build together 🧐🤓\n\nhttps://michaelbyrne.dev",
+   "matched": "\"build in public\"",
+   "gold_ratio": null,
+   "age_h": 0.7
+  },
+  {
+   "url": "https://x.com/soundhumor/status/2127141045184119167",
+   "author": "soundhumor",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:42:00Z",
+   "views": 35,
+   "likes": 1,
+   "replies": 2,
+   "reposts": 0,
+   "text": "new week, same side project, still going\n\nlet's connect. what are you building and how long have you been at it?",
+   "matched": "\"indie hacker\" \"side project\"",
+   "gold_ratio": null,
+   "age_h": 0.6
+  },
+  {
+   "url": "https://x.com/PavitraPatel12/status/2127133011250643366",
+   "author": "PavitraPatel12",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:10:04Z",
+   "views": 19,
+   "likes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "text": "I made a whatsapp community for my build in public project!\n\nHere is the link if you want to join.\nIt's crickets right now but expect it to grow a lot over the coming weeks.\n\nWe'll also be on discord soon!",
+   "matched": "\"build in public\"",
+   "gold_ratio": null,
+   "age_h": 1.1
+  },
+  {
+   "url": "https://x.com/TheRealSoShady/status/2127131352348934426",
+   "author": "TheRealSoShady",
+   "author_followers": null,
+   "posted_at": "2026-11-29T20:03:29Z",
+   "views": 27,
+   "likes": 2,
+   "replies": 1,
+   "reposts": 0,
+   "text": "I need to lock in again. I’ve already revamped the website again but I need to revamp the actual portfolio and build in public more at the process. I need some motion…",
+   "matched": "\"build in public\"",
+   "gold_ratio": null,
+   "age_h": 1.2
+  },
+  {
+   "url": "https://x.com/AjaySolleti/status/2126858607497011424",
+   "author": "AjaySolleti",
+   "author_followers": null,
+   "posted_at": "2026-11-29T01:59:41Z",
+   "views": 9,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "text": "Gave an agent my X account for a few days. Didn't like the posts it wrote, so I paused it. Now I just dump my ideas and it helps me shape them. How do you automate your posts?",
+   "matched": "\"how do you automate\" X OR twitter posting",
+   "gold_ratio": null,
+   "age_h": 19.3
+  },
+  {
+   "url": "https://x.com/corwinperdomo/status/2127097344542060872",
+   "author": "corwinperdomo",
+   "author_followers": null,
+   "posted_at": "2026-11-29T17:48:21Z",
+   "views": 262,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "text": "how do you automate instagram? using their api to post ?",
+   "matched": "\"how do you automate\"",
+   "gold_ratio": null,
+   "age_h": 3.5
+  }
+ ],
+ "mentions": [],
+ "accounts": [
+  {
+   "handle": "dhh",
+   "followers": null,
+   "bio": "Father of three, Creator of Ruby on Rails + Omarchy, Co-owner & CTO of 37signals, Shopify director, NYT best-selling author, and Le Mans 24h class-winner.",
+   "recent_post_url": "https://x.com/dhh/status/2127143391540453684"
+  },
+  {
+   "handle": "levelsio",
+   "followers": null,
+   "bio": "💸https://t.co/sQ0aiU7v02\n📸https://t.co/lAyoqmSBRX $68K/m\n🎮https://t.co/tF49atJ396 $44K/m\n🏡https://t.co/1oqUgfD6CZ $23K/m\n👙@X $20K/m\n🌍https://t.co/UXK5AFqCaQ $7K/m\n🏩https://t.co/4p4dzTDVN6 $3K/m\n💾@pieter\n📝https://t.co/8VnHmB3uah",
+   "recent_post_url": "https://x.com/levelsio/status/2127108878886412628"
+  },
+  {
+   "handle": "jerrickhakim",
+   "followers": null,
+   "bio": "Building the best app to run Claude and Codex on iPhone: @repogoapp. https://t.co/s1UBfg6NLl",
+   "recent_post_url": "https://x.com/jerrickhakim/status/2127125255994933634"
+  },
+  {
+   "handle": "fubenalvo_hu",
+   "followers": null,
+   "bio": "Programmer  / Technical Artist\nFounder / Editor @hungame_blog  - https://t.co/toXSfx1hBN \n#gamedev #hungame",
+   "recent_post_url": "https://x.com/fubenalvo_hu/status/2127147196218814528"
+  },
+  {
+   "handle": "doctorflowerlol",
+   "followers": null,
+   "bio": "game developer / 3D modeler / doctor\ncurrently working on Putrid Cupcake🧁☢️\nen/ru",
+   "recent_post_url": "https://x.com/doctorflowerlol/status/2127143450168754687"
+  },
+  {
+   "handle": "beausterling_",
+   "followers": null,
+   "bio": "I make videos with AI + code.\nExplainers, ads and short films, built by agents running 24/7 on a Mac mini.\nI share every workflow.",
+   "recent_post_url": "https://x.com/beausterling_/status/2127146976357843449"
+  },
+  {
+   "handle": "AndyImpLabs",
+   "followers": null,
+   "bio": "I make games with AI, no code needed. \n\nRoblox AI, Studio + Claude/Codex and every new AI game tool, tested so you don't have to. \n\n16+ creators.",
+   "recent_post_url": "https://x.com/AndyImpLabs/status/2127080969219772653"
+  },
+  {
+   "handle": "rewind02",
+   "followers": null,
+   "bio": "AI systems & workflows | Running distribution via AI UGC",
+   "recent_post_url": "https://x.com/rewind02/status/2126660672012394782"
+  },
+  {
+   "handle": "JamesBorow",
+   "followers": null,
+   "bio": "GM @Universal_Ads. 2x exited founder. Built @Snap ads. Founding partner @Crexinc. Co-Founder of @The_ADSN. All thoughts my own.",
+   "recent_post_url": "https://x.com/JamesBorow/status/2127128196412060132"
+  },
+  {
+   "handle": "KienanMclellan",
+   "followers": null,
+   "bio": "📍Toronto | Atlas Labs\nhttps://t.co/BQPrFcAFoU",
+   "recent_post_url": "https://x.com/KienanMclellan/status/2127139580482588734"
+  }
+ ],
+ "trends": [
+  {
+   "topic": "Shipping with Claude Code",
+   "example_urls": [
+    "https://x.com/AndyImpLabs/status/2127080969219772653",
+    "https://x.com/baylorlandry/status/2127121677024690244",
+    "https://x.com/beausterling_/status/2127146976357843449",
+    "https://x.com/BallaTheSenior/status/2127148302995206156"
+   ]
+  },
+  {
+   "topic": "Indie game devlogs",
+   "example_urls": [
+    "https://x.com/fubenalvo_hu/status/2127147196218814528",
+    "https://x.com/doctorflowerlol/status/2127143450168754687",
+    "https://x.com/rewind02/status/2126660672012394782",
+    "https://x.com/joshdbirdwell/status/2127137242468720952"
+   ]
+  },
+  {
+   "topic": "Agent skills and shared memory",
+   "example_urls": [
+    "https://x.com/_chillenbppp/status/2127122178294546790",
+    "https://x.com/AKhomssi/status/2127146902009585957",
+    "https://x.com/GuillaumeAIinSF/status/2127148998477877662"
+   ]
+  },
+  {
+   "topic": "Claude Code vs Codex for shipping",
+   "example_urls": [
+    "https://x.com/ahamam101/status/2127132992078303723",
+    "https://x.com/jerrickhakim/status/2127125255994933634",
+    "https://x.com/Ohbr17198/status/2127095317929873857"
+   ]
+  },
+  {
+   "topic": "Automating social posts",
+   "example_urls": [
+    "https://x.com/AjaySolleti/status/2126858607497011424",
+    "https://x.com/corwinperdomo/status/2127097344542060872"
+   ]
+  }
+ ]
+}

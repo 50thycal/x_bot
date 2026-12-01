@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-01",
+ "collected_at": "2026-12-01T03:49:16Z",
+ "usage": "model grok-4.7 · tokens in/out 68768/20608 · tools x_search_calls=12, x_posts_fetched=80 · cost $0.6122",
+ "cost_usd": 0.612224,
+ "posts": [
+  {
+   "url": "https://x.com/dsiqueiros07/status/2127609131750101048",
+   "author": "dsiqueiros07",
+   "author_followers": null,
+   "posted_at": "2026-12-01T03:42:00Z",
+   "views": 5,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Building ShipTight, I read a lot of launch posts from people who built with Lovable, Bolt and Claude Code.\n\nThe pattern I keep seeing: it works in the preview, then breaks on the real host.\n\nDeploy once before launch day and click through it logged out. What broke first for you?",
+   "matched": "Claude Code building / build in public",
+   "gold_ratio": null,
+   "age_h": 0.1
+  },
+  {
+   "url": "https://x.com/tlehman/status/2127607522836304075",
+   "author": "tlehman",
+   "author_followers": null,
+   "posted_at": "2026-12-01T03:35:37Z",
+   "views": 47,
+   "likes": 4,
+   "replies": 2,
+   "reposts": 0,
+   "text": "Building a category theory tool called catpad that can hook into a local AI agent, or Claude Code, and it uses a Lean compiler to check the types, and then produce commutative diagrams on the right. The diagrams are inspectable, and even editable, there's a two-way feedback loop",
+   "matched": "Claude Code building",
+   "gold_ratio": null,
+   "age_h": 0.2
+  },
+  {
+   "url": "https://x.com/blueberrycongee/status/2127606939383382179",
+   "author": "blueberrycongee",
+   "author_followers": null,
+   "posted_at": "2026-12-01T03:33:18Z",
+   "views": 18,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "this is literally why i'm building pipi — an open-source, local-first control plane for the coding agents you already use. claude code / codex / cursor / pi in parallel, delegate work, and see what's done vs stuck. basically a t3 bot, but engine-agnostic: https://github.com/blueberrycongee/pipi",
+   "matched": "AI agents open source / Claude Code",
+   "gold_ratio": null,
+   "age_h": 0.3
+  },
+  {
+   "url": "https://x.com/cultist_dev/status/2127606321256042633",
+   "author": "cultist_dev",
+   "author_followers": null,
+   "posted_at": "2026-12-01T03:30:50Z",
+   "views": 6,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "00:59 landing page\n01:52 live queue on real feeds\n02:05 accounts\n02:53 pull requests into your repo\n19:17 commit 31\n\nOne day. Built with Claude Code.",
+   "matched": "built with Claude Code",
+   "gold_ratio": null,
+   "age_h": 0.3
+  },
+  {
+   "url": "https://x.com/PedroSFH23/status/2127603989013275022",
+   "author": "PedroSFH23",
+   "author_followers": null,
+   "posted_at": "2026-12-01T03:21:34Z",
+   "views": 20,
+   "likes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "text": "Building a small game with your coding agent just got more approachable 🎮✨ OpenGame gives agents tools and ready to remix mini games, and works with coding agents like Claude Code and Codex.\nhttps://github.com/nexu-io/opengame",
+   "matched": "built with Claude Code OR Codex game",
+   "gold_ratio": null,
+   "age_h": 0.5
+  },
+  {
+   "url": "https://x.com/Marky_X_/status/2127605930342723963",
+   "author": "Marky_X_",
+   "author_followers": null,
+   "posted_at": "2026-12-01T03:29:17Z",
+   "views": 33,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "A silly variant I made many years ago was a betting version of Candy Land.\n\nBasically, you pick a piece you think will win and flip the card as normal to move. I made it as a joke.\n\nNow I'm prototyping a game that goes back to the \"flip card and move\" method with betting, but with Mario Kart/Wipeout shenanigans on top.\n\nWe'll see if it survives a live playtest.",
+   "matched": "playtesting / game development",
+   "gold_ratio": null,
+   "age_h": 0.3
+  },
+  {
+   "url": "https://x.com/ztobotua/status/2127599009829196106",
+   "author": "ztobotua",
+   "author_followers": null,
+   "posted_at": "2026-12-01T03:01:47Z",
+   "views": 15,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "As a PM, I built a multi-agent workflow to measure AI video detection precision.\n\n3 SQL subagents → stratified sample → 2 VLM subagents (false positives + false negatives) → human eval UI app → precision & recall.\n\n1 week of work →2 hours.\n\nHere's how:https://medium.com/@kvskellogg/how-i-built-a-multi-step-video-analysis-ai-agent-to-measure-activity-precision-f77518fcefb7",
+   "matched": "how I built agent",
+   "gold_ratio": null,
+   "age_h": 0.8
+  },
+  {
+   "url": "https://x.com/TeeDevh/status/2127594151932006497",
+   "author": "TeeDevh",
+   "author_followers": null,
+   "posted_at": "2026-12-01T02:42:29Z",
+   "views": 164,
+   "likes": 4,
+   "replies": 3,
+   "reposts": 0,
+   "text": "I shipped video in Reelazy 🎬\n\nYour AI agent now makes TikTok videos for your app:\n\n→ Copy a TikTok that's working\n→ Scenes, voice-over, captions, music, screen recordings\n→ One chat, a week of videos, all scheduled\n\nYour own Claude Code or Codex does the work 👇",
+   "matched": "just shipped / Claude Code OR Codex",
+   "gold_ratio": null,
+   "age_h": 1.1
+  },
+  {
+   "url": "https://x.com/trydotworks/status/2127588613240352898",
+   "author": "trydotworks",
+   "author_followers": null,
+   "posted_at": "2026-12-01T02:20:28Z",
+   "views": 33,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Here's how I built role-model:\n\n- There is a taxonomy of 28 roles, each with 10 tasks, and there's also cross-role tasks that are allowed\n- Model catalog holds pricing and modalities/capabilities metadata\n- Built in benchmark seeds the Quality score, Speed score, and scores some roles and tasks",
+   "matched": "how I built tool",
+   "gold_ratio": null,
+   "age_h": 1.5
+  },
+  {
+   "url": "https://x.com/yegor/status/2127580089974153341",
+   "author": "yegor",
+   "author_followers": null,
+   "posted_at": "2026-12-01T01:46:36Z",
+   "views": 1317,
+   "likes": 15,
+   "replies": 4,
+   "reposts": 0,
+   "text": "Lots of people asking how I built COO. Here's how it actually worked... as told by the model (Opus) that made most of it, from my perspective. \n\nHow the work ran\n- My job was mostly writing briefs and playtesting. Every big push started with me describing what I wanted in plain English, and that went at the top of a doc the agents worked from\n- I ran a bunch of agents at once, mostly Claude Code",
+   "matched": "how I built game / Claude Code / playtesting",
+   "gold_ratio": null,
+   "age_h": 2.0
+  },
+  {
+   "url": "https://x.com/Mr_Bedford/status/2127535785444343924",
+   "author": "Mr_Bedford",
+   "author_followers": null,
+   "posted_at": "2026-11-30T22:50:33Z",
+   "views": 24,
+   "likes": 2,
+   "replies": 1,
+   "reposts": 0,
+   "text": "Hi Karik! I'm a solo indie hacker founder! 😄 I’m building apps and games with AI and sharing completed projects on X!",
+   "matched": "indie hacker",
+   "gold_ratio": null,
+   "age_h": 5.0
+  },
+  {
+   "url": "https://x.com/quantamentalguy/status/2127523076946436308",
+   "author": "quantamentalguy",
+   "author_followers": null,
+   "posted_at": "2026-11-30T22:00:03Z",
+   "views": 50,
+   "likes": 2,
+   "replies": 1,
+   "reposts": 0,
+   "text": "Love Ollama's convenience, but secretly crave raw llama.cpp speed? 🏎️💨 \n\nI just built and open-sourced ollama2cpp — a CLI tool that launches a tuned llama-server directly on top of the GGUF models you already pulled with Ollama. No re-downloading, no converting, no duplicate files!",
+   "matched": "how I built tool / open source",
+   "gold_ratio": null,
+   "age_h": 5.8
+  },
+  {
+   "url": "https://x.com/dhh/status/2127506413584887922",
+   "author": "dhh",
+   "author_followers": null,
+   "posted_at": "2026-11-30T20:53:50Z",
+   "views": 14826,
+   "likes": 304,
+   "replies": 17,
+   "reposts": 8,
+   "text": "I've talked to quite a few startups who are going all-in on Omarchy. Love to see this, John! 🤘",
+   "matched": "from:dhh",
+   "gold_ratio": null,
+   "age_h": 6.9
+  },
+  {
+   "url": "https://x.com/dhh/status/2127505924738981977",
+   "author": "dhh",
+   "author_followers": null,
+   "posted_at": "2026-11-30T20:51:54Z",
+   "views": 2399,
+   "likes": 34,
+   "replies": 3,
+   "reposts": 1,
+   "text": "The single most common prompt I give is \"could this be simpler?\" and the answer is almost always YES! But so it was with the squishy humans!",
+   "matched": "from:dhh",
+   "gold_ratio": null,
+   "age_h": 7.0
+  },
+  {
+   "url": "https://x.com/bassil_khilo/status/2127480556157813112",
+   "author": "bassil_khilo",
+   "author_followers": null,
+   "posted_at": "2026-11-30T19:11:05Z",
+   "views": 30,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "We're building 3 of these in one place. Here's my Claude and a teammate's Codex in the same room, sharing the same history, fixing a bug together. Try it at https://s.space",
+   "matched": "Claude Code / Codex",
+   "gold_ratio": null,
+   "age_h": 8.6
+  },
+  {
+   "url": "https://x.com/levelsio/status/2127464738120687676",
+   "author": "levelsio",
+   "author_followers": null,
+   "posted_at": "2026-11-30T18:08:14Z",
+   "views": 3139,
+   "likes": 6,
+   "replies": 7,
+   "reposts": 0,
+   "text": "Only 258 planes, why it takes years to do this? It's just a Starlink dish and change the router? They're doing like 1 plane a week?",
+   "matched": "from:levelsio",
+   "gold_ratio": null,
+   "age_h": 9.7
+  },
+  {
+   "url": "https://x.com/levelsio/status/2127462225984278565",
+   "author": "levelsio",
+   "author_followers": null,
+   "posted_at": "2026-11-30T17:58:15Z",
+   "views": 1155,
+   "likes": 6,
+   "replies": 1,
+   "reposts": 0,
+   "text": "At least it's not AI replies\n\nI'm not super against AI posts if it actually adds something interesting to my timeline",
+   "matched": "from:levelsio",
+   "gold_ratio": null,
+   "age_h": 9.9
+  },
+  {
+   "url": "https://x.com/capitolino_org/status/2127327476905087254",
+   "author": "capitolino_org",
+   "author_followers": null,
+   "posted_at": "2026-11-30T09:02:48Z",
+   "views": 71,
+   "likes": 2,
+   "replies": 1,
+   "reposts": 0,
+   "text": "Building a game with AI as my dev team.\n\nA girl alone on a snowy mountain. \n\nHow it works:\nClaude plans the design and writes request files in a shared Drive folder.\nCodex reads them and paints into the art folder.\nI steer and decide.",
+   "matched": "how it works / built with Codex game",
+   "gold_ratio": null,
+   "age_h": 18.8
+  },
+  {
+   "url": "https://x.com/Acaibird/status/2127062789995090412",
+   "author": "Acaibird",
+   "author_followers": null,
+   "posted_at": "2026-11-29T15:31:02Z",
+   "views": 51,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "The highlight of my weekend was opening my Gmail and finding out I got early access to Rex Terminal @superlogical @mitchellh . I've been loving it so far and have already fully switched from Ghostty to Rex.\n\nRex looks absolutely gorgeous, feels buttery smooth, and integrates beautifully with Apple's Liquid Glass design.\n\nWhat I really love is that AI agents like Codex can manage tabs",
+   "matched": "coding from my iPhone / Codex",
+   "gold_ratio": null,
+   "age_h": 36.3
+  },
+  {
+   "url": "https://x.com/0x77686f616d69_/status/2127060687096533492",
+   "author": "0x77686f616d69_",
+   "author_followers": null,
+   "posted_at": "2026-11-29T15:22:41Z",
+   "views": 9,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "For many of us, coding agents have replaced doomscrolling. When I’m on the toilet, lying in bed, or in a lull while hanging out with friends, I still get the urge to reach for my phone. But instead of opening a feed, I’d rather check how a task is going, answer a question from the agent, or kick off a new idea while it’s fresh.\n\nI’m not looking to do all my coding on my phone.",
+   "matched": "coding on my phone",
+   "gold_ratio": null,
+   "age_h": 36.4
+  },
+  {
+   "url": "https://x.com/mad_minifi/status/2127046366018806054",
+   "author": "mad_minifi",
+   "author_followers": null,
+   "posted_at": "2026-11-29T14:25:46Z",
+   "views": 98,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Exactly! \n\nI’ve been doing this with Claude and Codex for several months now and it’s magnificent. \n\nCode base and relevant files etc. all on my Mac mini (running 24/7), connected via Tailscale. Sessions are basically running directly on the Mac mini.",
+   "matched": "coding from my iPhone",
+   "gold_ratio": null,
+   "age_h": 37.4
+  },
+  {
+   "url": "https://x.com/fialaerik/status/2127004143638429754",
+   "author": "fialaerik",
+   "author_followers": null,
+   "posted_at": "2026-11-29T11:38:00Z",
+   "views": 139,
+   "likes": 6,
+   "replies": 11,
+   "reposts": 0,
+   "text": "found a repo with 410 claude code skills and a 6 week solo founder shipping plan. meanwhile my v1 went out sunday night with a hardcoded price and a console.log still in prod lol. nobody has complained yet, ugly ships count",
+   "matched": "Claude Code shipped / indie",
+   "gold_ratio": null,
+   "age_h": 40.2
+  }
+ ],
+ "mentions": [],
+ "accounts": [
+  {
+   "handle": "levelsio",
+   "followers": null,
+   "bio": "💸https://t.co/sQ0aiU7v02\n📸https://t.co/lAyoqmSBRX $68K/m\n🎮https://t.co/tF49atJ396 $44K/m\n🏡https://t.co/1oqUgfD6CZ $23K/m\n👙@X $20K/m\n🌍https://t.co/UXK5AFqCaQ $7K/m\n🏩https://t.co/4p4dzTDVN6 $3K/m\n💾@pieter\n📝https://t.co/8VnHmB3uah",
+   "recent_post_url": "https://x.com/levelsio/status/2127464738120687676"
+  },
+  {
+   "handle": "dhh",
+   "followers": null,
+   "bio": "Father of three, Creator of Ruby on Rails + Omarchy, Co-owner & CTO of 37signals, Shopify director, NYT best-selling author, and Le Mans 24h class-winner.",
+   "recent_post_url": "https://x.com/dhh/status/2127506413584887922"
+  },
+  {
+   "handle": "dsiqueiros07",
+   "followers": null,
+   "bio": "Building @shiptightdev, free launch-safety checks for AI-built apps. Sharing the build in public. Phoenix, AZ.",
+   "recent_post_url": "https://x.com/dsiqueiros07/status/2127609131750101048"
+  },
+  {
+   "handle": "tlehman",
+   "followers": null,
+   "bio": "spec engineering @functorialdev",
+   "recent_post_url": "https://x.com/tlehman/status/2127607522836304075"
+  },
+  {
+   "handle": "blueberrycongee",
+   "followers": null,
+   "bio": "AI agents @modelbest_ai",
+   "recent_post_url": "https://x.com/blueberrycongee/status/2127606939383382179"
+  },
+  {
+   "handle": "yegor",
+   "followers": null,
+   "bio": "Co-Founder @Windscribe  and @controldns. Fly planes, and pigeons, sometimes.",
+   "recent_post_url": "https://x.com/yegor/status/2127580089974153341"
+  },
+  {
+   "handle": "trydotworks",
+   "followers": null,
+   "bio": "北方不败\n\nhttps://t.co/Sy3vqW1tbJ\nhttps://t.co/pcbZdFxtA5\n\n🇸🇪 pm and indie dev in 🇨🇳 since 2010. Prev: @dji @oppo @oneplus",
+   "recent_post_url": "https://x.com/trydotworks/status/2127588613240352898"
+  },
+  {
+   "handle": "TeeDevh",
+   "followers": null,
+   "bio": "26 | I make guitar saas\n85K+ users\n\nhttps://t.co/GvTZiOxTdt\nhttps://t.co/kQ9wBtM21R",
+   "recent_post_url": "https://x.com/TeeDevh/status/2127594151932006497"
+  },
+  {
+   "handle": "fialaerik",
+   "followers": null,
+   "bio": "Current: https://t.co/AuZ5XdGsuN, https://t.co/WKhQlhcXcd, and 4 more\nAcquired: https://t.co/Qco6cd00gq",
+   "recent_post_url": "https://x.com/fialaerik/status/2127004143638429754"
+  },
+  {
+   "handle": "Mr_Bedford",
+   "followers": null,
+   "bio": "Building apps, interactive 3D experiments, games\nhttps://t.co/o6bytmWt9F",
+   "recent_post_url": "https://x.com/Mr_Bedford/status/2127535785444343924"
+  }
+ ],
+ "trends": [
+  {
+   "topic": "Shipping with Claude Code and Codex",
+   "example_urls": [
+    "https://x.com/yegor/status/2127580089974153341",
+    "https://x.com/cultist_dev/status/2127606321256042633",
+    "https://x.com/capitolino_org/status/2127327476905087254",
+    "https://x.com/TeeDevh/status/2127594151932006497"
+   ]
+  },
+  {
+   "topic": "Agents playtesting or driving the product",
+   "example_urls": [
+    "https://x.com/yegor/status/2127580089974153341",
+    "https://x.com/Marky_X_/status/2127605930342723963",
+    "https://x.com/dsiqueiros07/status/2127609131750101048"
+   ]
+  },
+  {
+   "topic": "Coding agents from iPhone",
+   "example_urls": [
+    "https://x.com/mad_minifi/status/2127046366018806054",
+    "https://x.com/0x77686f616d69_/status/2127060687096533492",
+    "https://x.com/Acaibird/status/2127062789995090412"
+   ]
+  },
+  {
+   "topic": "Open-source agent and local-model tools",
+   "example_urls": [
+    "https://x.com/blueberrycongee/status/2127606939383382179",
+    "https://x.com/quantamentalguy/status/2127523076946436308",
+    "https://x.com/PedroSFH23/status/2127603989013275022"
+   ]
+  },
+  {
+   "topic": "Indie shipping in public",
+   "example_urls": [
+    "https://x.com/dsiqueiros07/status/2127609131750101048",
+    "https://x.com/fialaerik/status/2127004143638429754",
+    "https://x.com/Mr_Bedford/status/2127535785444343924"
+   ]
+  }
+ ]
+}
