@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-03",
+ "collected_at": "2026-12-03T15:51:08Z",
+ "usage": "model grok-4.7 · tokens in/out 113160/21655 · tools x_search_calls=14, x_posts_fetched=99 · cost $0.7723",
+ "cost_usd": 0.772338,
+ "posts": [
+  {
+   "url": "https://x.com/noobiethe13/status/2128496981400240441",
+   "author": "noobiethe13",
+   "author_followers": null,
+   "posted_at": "2026-12-03T14:30:00Z",
+   "views": 54,
+   "likes": 2,
+   "replies": 1,
+   "reposts": 0,
+   "text": "My first app is a subscription. 8 people saw its paywall and nobody started a trial.\n\nSo the four I launched this week, built with Claude Code, cost one purchase, once.\n\nSubscription or one-time, which did you pick? If you sell your own apps, let's connect, I post what I build here every day.",
+   "matched": "built with Claude Code",
+   "gold_ratio": null,
+   "age_h": 1.4
+  },
+  {
+   "url": "https://x.com/itsMarioJJ/status/2128508305454629159",
+   "author": "itsMarioJJ",
+   "author_followers": null,
+   "posted_at": "2026-12-03T15:15:00Z",
+   "views": 86,
+   "likes": 4,
+   "replies": 4,
+   "reposts": 0,
+   "text": "坦白说，全职做独立开发这一年，我发现 Vibe Coding 最大的错觉，就是以为把产品做出来就赢了。\n\n现在用 Gemini 加 Codex，一周就能搓出一个能跑的软件。可上线那天点开后台，访客数个位数，才发现最难的从来都在代码之外。\n\n做产品写代码只占两成精力，剩下八成全在想怎么让人知道你做了这个东西",
+   "matched": "Codex vibe coding",
+   "gold_ratio": null,
+   "age_h": 0.6
+  },
+  {
+   "url": "https://x.com/Huang1ZZ/status/2128505033578938861",
+   "author": "Huang1ZZ",
+   "author_followers": null,
+   "posted_at": "2026-12-03T15:02:00Z",
+   "views": 10,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Codex 里有个 SVG & 3D Design 插件了。OpenAI 开发者号的演示是：没做过 SVG、没开过 Blender 的人，也能做出可编辑的插画、交互图形和 3D 模型。\n我前两天问过，Vibe Coding 做的页面总差点意思。会不会素材这一块一直是短板？\n做小游戏、小工具的朋友，素材你们现在怎么搞？",
+   "matched": "Codex vibe coding",
+   "gold_ratio": null,
+   "age_h": 0.8
+  },
+  {
+   "url": "https://x.com/ayunpro/status/2128501599983292680",
+   "author": "ayunpro",
+   "author_followers": null,
+   "posted_at": "2026-12-03T14:48:21Z",
+   "views": 9,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "手机上远程操作CodeX，地铁通勤中也能做App了\nCodeX是支持远程手机操作的，手机上直接控制电脑里CodeX的项目。\n这个功能虽然早就有了，但一直没有用。这次配好了，地铁通勤路上也能Vibe Coding了",
+   "matched": "coding on my phone / Codex vibe coding",
+   "gold_ratio": null,
+   "age_h": 1.0
+  },
+  {
+   "url": "https://x.com/chenchengpro/status/2128469422981750916",
+   "author": "chenchengpro",
+   "author_followers": null,
+   "posted_at": "2026-12-03T12:40:30Z",
+   "views": 6839,
+   "likes": 89,
+   "replies": 13,
+   "reposts": 9,
+   "text": "How I work with Agents\n\n纯手写一篇，讲讲当下我的 AI 编程和工作方法。\n\n模型和 agent 我基本啥都会用一些。模型用的比较多的是 opus 5.5、gemini 4 neon、qwen 4 和 dsf，以及 gpt 6.2 sol，出于速度和成本考虑，不同场景用不同的模型。code agent 也是，模型在哪就用啥，qodercli、claude code、codex 和 agy，完全不挑。\n\n不挑 code agent 的原因在于，目前已经相对比较少直接用 tui。按现在模型的能力和并发的任务数，大部分任务都不太需要关心过程，只要关心结果和中间需要人做决策的部分。所以中间态的文本、调用了啥工具、做了啥思考，都已经不那么重要。",
+   "matched": "coding on my phone / how I work with agents",
+   "gold_ratio": null,
+   "age_h": 3.2
+  },
+  {
+   "url": "https://x.com/Promixyz/status/2128497339207684180",
+   "author": "Promixyz",
+   "author_followers": null,
+   "posted_at": "2026-12-03T14:31:25Z",
+   "views": 227,
+   "likes": 7,
+   "replies": 2,
+   "reposts": 0,
+   "text": "here’s how i built a robot skating test around one weight shift, with Claude Code on screen and two synchronized views in a Blender-style workspace.\n\nwatch the supporting knee as the courier turns. on the left, you can follow it through the color-coded skeleton. on the right, you can see exactly when the orange jacket moves over the planted skate.",
+   "matched": "how I built / Claude Code",
+   "gold_ratio": null,
+   "age_h": 1.3
+  },
+  {
+   "url": "https://x.com/hkprogsociety/status/2128514510441111816",
+   "author": "hkprogsociety",
+   "author_followers": null,
+   "posted_at": "2026-12-03T15:39:39Z",
+   "views": 3,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "How I built background jobs for my desktop AI companion: 32 at once, 64 KB of output, and the beginning you…\n\nhttps://www.worldprogramming.org/posts/how-i-built-background-jobs-for-my-desktop-ai-companion-32-at-once-64-kb-of-output-and-the-beginning-you-can-never-read-back-fyasex",
+   "matched": "how I built",
+   "gold_ratio": null,
+   "age_h": 0.2
+  },
+  {
+   "url": "https://x.com/xjaxax/status/2128429044471316580",
+   "author": "xjaxax",
+   "author_followers": null,
+   "posted_at": "2026-12-03T10:00:03Z",
+   "views": 426,
+   "likes": 7,
+   "replies": 10,
+   "reposts": 0,
+   "text": "This is how i set up my extremely simple and minimalist engineering bot team on Grokbot.\n\nI used to have an engineering chief of staff, 3 engineers, 1 PM and multiple scheduled tasks. It was burning my usage abit too fast, so i trimmed it down to only what i actually need.\n\n> THE TEAM\n- 1 engineering chief of staff\n- 2 engineers (with Claude Code CLI installed within their own computer)",
+   "matched": "how I built agent",
+   "gold_ratio": null,
+   "age_h": 5.9
+  },
+  {
+   "url": "https://x.com/ErwinWu000/status/2128445464525856886",
+   "author": "ErwinWu000",
+   "author_followers": null,
+   "posted_at": "2026-12-03T11:05:18Z",
+   "views": 233,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Let your AI read this and rewrite you AGENT.md accordingly\n\nhttps://zonderlabs.com/slop",
+   "matched": "Codex vibe coding search (quoted post)",
+   "gold_ratio": null,
+   "age_h": 4.8
+  },
+  {
+   "url": "https://x.com/AgnoHQ/status/2128506957489226220",
+   "author": "AgnoHQ",
+   "author_followers": null,
+   "posted_at": "2026-12-03T15:09:39Z",
+   "views": 50,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "text": "What shipped:\n\n• Super Agent runs the platform tools itself, and each tool still checks the caller’s permissions\n\n• Agents stream replies and post approval cards in Slack’s agent view\n\n• AgentOS speaks A2A v1.0, so agents built on other frameworks can call yours\n\n• CompanyOS Tasks and Routines can go to Mini Agent or any agent you publish in Studio\n\n• The AgentOS homepage shows daily metrics",
+   "matched": "Codex shipped",
+   "gold_ratio": null,
+   "age_h": 0.7
+  },
+  {
+   "url": "https://x.com/melayaorg/status/2128507380849615055",
+   "author": "melayaorg",
+   "author_followers": null,
+   "posted_at": "2026-12-03T15:11:20Z",
+   "views": 36,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "We spent November testing a team of AI executives on our own company. EXCOM is coming soon. Also shipped: tools for @Microsoft 365, @QuickBooks, @Xero and @Shopify, steadier local models on @ollama and @lmstudio, and Zero Data Retention. https://x.com/i/article/2128506785606627328",
+   "matched": "Codex shipped",
+   "gold_ratio": null,
+   "age_h": 0.7
+  },
+  {
+   "url": "https://x.com/JagTheHero/status/2128515328829538323",
+   "author": "JagTheHero",
+   "author_followers": null,
+   "posted_at": "2026-12-03T15:42:54Z",
+   "views": 2,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "You do that after you validate it with automated playtesting.\n\nSimilar to how programmers write tests for their code to catch bugs before people do.",
+   "matched": "automated playtesting",
+   "gold_ratio": null,
+   "age_h": 0.1
+  },
+  {
+   "url": "https://x.com/Antonio__Capone/status/2128355492401430836",
+   "author": "Antonio__Capone",
+   "author_followers": null,
+   "posted_at": "2026-12-03T05:07:46Z",
+   "views": 47,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "PRIZRAK — 0.90.1: \"Сцепка\", contact\n\nVersion 0.90.1.\n\nThe second half of air-to-air refuelling. Behind the tanker there's now a hose and a drogue that move in the air. You can plug in, take fuel and drop off. The test pilot does it for real. The numbers are the project's, from its handover and README. I didn't re-measure them.",
+   "matched": "devlog",
+   "gold_ratio": null,
+   "age_h": 10.7
+  },
+  {
+   "url": "https://x.com/Antonio__Capone/status/2128131678044320074",
+   "author": "Antonio__Capone",
+   "author_followers": null,
+   "posted_at": "2026-12-02T14:18:25Z",
+   "views": 142,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "PRIZRAK — node 89: test your own air defence, and vanish for a lost Cessna\n\nVersion 0.89.0.\n\nTwo new orders, and with them the first batch of the experimental missions is complete. In \"Bersaglio di controllo\" (\"control target\"), command wants to know whether the Thuringian air defence can see a low-signature aircraft, and only the top knows.",
+   "matched": "devlog",
+   "gold_ratio": null,
+   "age_h": 25.5
+  },
+  {
+   "url": "https://x.com/digitalxbunker/status/2128231145288450420",
+   "author": "digitalxbunker",
+   "author_followers": null,
+   "posted_at": "2026-12-02T20:53:40Z",
+   "views": 105,
+   "likes": 2,
+   "replies": 0,
+   "reposts": 0,
+   "text": "In episode one, Royal Site only had debug buttons, a stock mannequin, and a floating rifle. Quite a bit changed since then. I built a real lobby with Heavy, Medium, and Light modular bays, added the First Drop loading screen, and put my own robot body on the field.\n\nThe sculpted mechanical hands actually grip the rifle now.",
+   "matched": "devlog",
+   "gold_ratio": null,
+   "age_h": 19.0
+  },
+  {
+   "url": "https://x.com/stand_eternal/status/2128161526465069519",
+   "author": "stand_eternal",
+   "author_followers": null,
+   "posted_at": "2026-12-02T16:17:01Z",
+   "views": 11,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "text": "Devlog #17: The Road to Alpha.\n\nWe are speeding up toward a first closed alpha, likely before the end of December. Here is everything we built while the devlog told one story a week: the rally, Wonders, Faction Wars, merchants, crises, and more.\n\nhttps://standeternal.com/devlog/the-road-to-alpha",
+   "matched": "devlog",
+   "gold_ratio": null,
+   "age_h": 23.6
+  },
+  {
+   "url": "https://x.com/SecondChanceGme/status/2128104100508180990",
+   "author": "SecondChanceGme",
+   "author_followers": null,
+   "posted_at": "2026-12-02T12:28:50Z",
+   "views": 148,
+   "likes": 6,
+   "replies": 1,
+   "reposts": 0,
+   "text": "Look at this tank. Clear water, a manta gliding over a jack, and the sand floor catching the light. I built a whole aquarium in a Midlands town and I am made up with how it looks.\n\nThe devlog:\nhttps://secondchancegame.com/devlog/2026-11-29-glowing-eyebrows?s=x\n#gamedev #indiedev",
+   "matched": "devlog",
+   "gold_ratio": null,
+   "age_h": 27.4
+  },
+  {
+   "url": "https://x.com/JaBArcade/status/2127855344600645873",
+   "author": "JaBArcade",
+   "author_followers": null,
+   "posted_at": "2026-12-01T20:00:22Z",
+   "views": 417,
+   "likes": 11,
+   "replies": 5,
+   "reposts": 1,
+   "text": "This Month at JaB:\n\nMeet Lanky, our cloth-simmed creature 🧍\nA child's bedroom, built in Godot 🛏️\nA faster Blender → Godot workflow ⚡\nWhy we're leaving Unreal for Godot 🔄\nZombies prototype with multiplayer 🧟\n\n🔗 https://jabarcade.com/devlogs/2026-11/\n\n#devlog I #IndieGameDev I #gamedev",
+   "matched": "devlog",
+   "gold_ratio": null,
+   "age_h": 43.8
+  },
+  {
+   "url": "https://x.com/shmidtqq/status/2127810520631697756",
+   "author": "shmidtqq",
+   "author_followers": null,
+   "posted_at": "2026-12-01T17:02:15Z",
+   "views": 4856,
+   "likes": 69,
+   "replies": 18,
+   "reposts": 2,
+   "text": "YOUR CLAUDE CODE GAME CAN NOW BE MULTIPLAYER. PLAYABLE FROM A LINK.\n\neveryone's building games in claude code and cursor now. almost none of them get played: no servers, no multiplayer, no way to charge a cent.\n\nthe sandbox studio went live today, and it covers exactly that part.\n\nhow it works:\n→ you describe the game in claude code, cursor or codex",
+   "matched": "built with Claude Code game",
+   "gold_ratio": null,
+   "age_h": 46.8
+  },
+  {
+   "url": "https://x.com/sonuv_dev/status/2127997308742902233",
+   "author": "sonuv_dev",
+   "author_followers": null,
+   "posted_at": "2026-12-02T05:24:29Z",
+   "views": 3649,
+   "likes": 9,
+   "replies": 4,
+   "reposts": 1,
+   "text": "A fun experiment for anyone building with Claude Code or Codex:\n\nGive your app to someone who has never seen it before.\n\nDon't explain anything. Just watch them use it.\n\nEvery time you feel the urge to say \"actually, you're supposed to click here,\" write it down.\n\nCongratulations, you've just discovered your next product roadmap without generating a single line of code.",
+   "matched": "anyone building with Claude Code",
+   "gold_ratio": null,
+   "age_h": 34.4
+  },
+  {
+   "url": "https://x.com/levelsio/status/2128485778917650939",
+   "author": "levelsio",
+   "author_followers": null,
+   "posted_at": "2026-12-03T13:45:29Z",
+   "views": 40266,
+   "likes": 827,
+   "replies": 53,
+   "reposts": 31,
+   "text": "Tailscale just added post-quantum cryptography to stay safe!",
+   "matched": "from:levelsio",
+   "gold_ratio": null,
+   "age_h": 2.1
+  },
+  {
+   "url": "https://x.com/levelsio/status/2128485934375301390",
+   "author": "levelsio",
+   "author_followers": null,
+   "posted_at": "2026-12-03T13:46:06Z",
+   "views": 16653,
+   "likes": 93,
+   "replies": 27,
+   "reposts": 1,
+   "text": "My PHP 🥹🥹🥹",
+   "matched": "from:levelsio",
+   "gold_ratio": null,
+   "age_h": 2.1
+  },
+  {
+   "url": "https://x.com/dhh/status/2128470429316571460",
+   "author": "dhh",
+   "author_followers": null,
+   "posted_at": "2026-12-03T12:44:30Z",
+   "views": 11513,
+   "likes": 183,
+   "replies": 15,
+   "reposts": 1,
+   "text": "We fixed everything. https://github.com/omacom/folio/releases/tag/v0.8.2",
+   "matched": "from:dhh",
+   "gold_ratio": null,
+   "age_h": 3.1
+  },
+  {
+   "url": "https://x.com/dhh/status/2128454038966370778",
+   "author": "dhh",
+   "author_followers": null,
+   "posted_at": "2026-12-03T11:39:22Z",
+   "views": 970,
+   "likes": 9,
+   "replies": 1,
+   "reposts": 0,
+   "text": "I would pick the XPS16/358H. Sublime build quality, super light, very powerful. Not a fan of the Framework16 (but the new 13 Pro is good). Haven't tried the Lenovo.",
+   "matched": "from:dhh",
+   "gold_ratio": null,
+   "age_h": 4.2
+  }
+ ],
+ "mentions": [],
+ "accounts": [
+  {
+   "handle": "noobiethe13",
+   "followers": null,
+   "bio": "Engineer • Mobile Apps • Exploring Systems & AI\n\nShipping apps solo, in public. See them all at https://t.co/Em5Jym7ocf",
+   "recent_post_url": "https://x.com/noobiethe13/status/2128496981400240441"
+  },
+  {
+   "handle": "Antonio__Capone",
+   "followers": null,
+   "bio": "𝙻𝚊𝚝𝚎𝚕𝚢 𝙾𝙱𝚂𝙴𝚂𝚂𝙴𝙳 𝚠𝚒𝚝𝚑 𝚛𝚎𝚟𝚎𝚛𝚜𝚎 𝚎𝚗𝚐𝚒𝚗𝚎𝚎𝚛𝚒𝚗𝚐 𝙳𝙾𝚂 𝚐𝚊𝚖𝚎𝚜 𝚊𝚗𝚍 𝚌𝚛𝚎𝚊𝚝𝚒𝚗𝚐 𝚌𝚞𝚜𝚝𝚘𝚖 𝚜𝚘𝚏𝚝𝚠𝚊re with #Claude.",
+   "recent_post_url": "https://x.com/Antonio__Capone/status/2128355492401430836"
+  },
+  {
+   "handle": "chenchengpro",
+   "followers": null,
+   "bio": "engineering @qoder_ai_ide, created umijs, dvajs, mako and neovate code.",
+   "recent_post_url": "https://x.com/chenchengpro/status/2128469422981750916"
+  },
+  {
+   "handle": "digitalxbunker",
+   "followers": null,
+   "bio": "Independent production studio crafting immersive digital experiences, games, and media. Focused on deep storytelling and innovative technology.",
+   "recent_post_url": "https://x.com/digitalxbunker/status/2128231145288450420"
+  },
+  {
+   "handle": "JaBArcade",
+   "followers": null,
+   "bio": "A Tiny Team of Two Taking a JaB at #gamedev\n\nOur Discord!\nhttps://t.co/4FJJiZA1XX\n\nOur Email!\ncontact@jabarcade.com\n\n#indiegame #TheDarkDelivers #horror",
+   "recent_post_url": "https://x.com/JaBArcade/status/2127855344600645873"
+  },
+  {
+   "handle": "shmidtqq",
+   "followers": null,
+   "bio": "predicting the future with code / ai × finance / ex xAI / tg: shmidtqq\n\nads via https://t.co/wk6O0j61Sn",
+   "recent_post_url": "https://x.com/shmidtqq/status/2127810520631697756"
+  },
+  {
+   "handle": "ErwinWu000",
+   "followers": null,
+   "bio": "Engineer (ex-Alibaba, Shopee) & HCI PhD\nBuilding https://t.co/vIXs3fo2aL\nWriting deep dives on agent workflows, system design & human-AI interaction.",
+   "recent_post_url": "https://x.com/ErwinWu000/status/2128445464525856886"
+  },
+  {
+   "handle": "itsMarioJJ",
+   "followers": null,
+   "bio": "写代码，折腾生活。\nAI、科技、产品、旅行\nTechnology / Business / Life",
+   "recent_post_url": "https://x.com/itsMarioJJ/status/2128508305454629159"
+  },
+  {
+   "handle": "ayunpro",
+   "followers": null,
+   "bio": "做产品验证想法。\n去AI的海边整点Token。",
+   "recent_post_url": "https://x.com/ayunpro/status/2128501599983292680"
+  },
+  {
+   "handle": "levelsio",
+   "followers": null,
+   "bio": "💸https://t.co/sQ0aiU7v02\n📸https://t.co/lAyoqmSBRX $68K/m\n🎮https://t.co/tF49atJ396 $44K/m\n🏡https://t.co/1oqUgfD6CZ $23K/m\n👙@X $20K/m\n🌍https://t.co/UXK5AFqCaQ $7K/m\n🏩https://t.co/4p4dzTDVN6 $3K/m\n💾@pieter\n📝https://t.co/8VnHmB3uah",
+   "recent_post_url": "https://x.com/levelsio/status/2128485778917650939"
+  }
+ ],
+ "trends": [
+  {
+   "topic": "Shipping with Claude Code and Codex",
+   "example_urls": [
+    "https://x.com/noobiethe13/status/2128496981400240441",
+    "https://x.com/shmidtqq/status/2127810520631697756",
+    "https://x.com/Promixyz/status/2128497339207684180"
+   ]
+  },
+  {
+   "topic": "Indie game devlogs",
+   "example_urls": [
+    "https://x.com/Antonio__Capone/status/2128355492401430836",
+    "https://x.com/digitalxbunker/status/2128231145288450420",
+    "https://x.com/JaBArcade/status/2127855344600645873"
+   ]
+  },
+  {
+   "topic": "Automated playtesting and in-engine test pilots",
+   "example_urls": [
+    "https://x.com/JagTheHero/status/2128515328829538323",
+    "https://x.com/Antonio__Capone/status/2128355492401430836"
+   ]
+  },
+  {
+   "topic": "Coding agents from a phone",
+   "example_urls": [
+    "https://x.com/ayunpro/status/2128501599983292680",
+    "https://x.com/chenchengpro/status/2128469422981750916"
+   ]
+  },
+  {
+   "topic": "Getting users is harder than the build",
+   "example_urls": [
+    "https://x.com/itsMarioJJ/status/2128508305454629159",
+    "https://x.com/shmidtqq/status/2127810520631697756",
+    "https://x.com/sonuv_dev/status/2127997308742902233"
+   ]
+  }
+ ]
+}
