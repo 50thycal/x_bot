@@ -8,7 +8,9 @@ anything technical. Now I work full time and just had a baby, so I have even les
 build the game anyway. I'm learning as I go, it isn't perfect and probably never will be, and I want
 feedback.
 
-- One-line version: the kid who wanted to make games finally can, and the help is AI.
+- One-line version (from the tube_bot handoff): "The kid on the junk PC finally has a team, and the team is AI."
+- Origin detail (mine, OK to use): made games in GameMaker Studio on a junk PC as a kid; none got finished.
+- Suggested bio (only change it if I ask): "Made games in GameMaker on a junk PC as a kid. Now building them with AI. Shipping in public."
 - Tone: humble, honest, "I have no idea what I'm doing" is fine. Pro-developer: AI let *me* do this,
   never "AI replaces devs". Proof (clips, real bugs, real numbers) beats adjectives.
 - Life context I may mention: full-time job, new baby, building in the gaps. Don't overplay it or
