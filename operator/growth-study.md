@@ -23,6 +23,7 @@ Survivorship bias: keep only patterns that are specific, then test them on our o
 |---|---|---|
 | @pandaDevHQ | 430 | 2026-11-25, 3.6K likes: "solo dev, building it in the evenings after work" |
 | @fuzzwaa | 424 | 2026-11-26, 2.3K likes: "I'm a designer, not a programmer. I vibe-coded my first mobile game" |
+| @coolerwave | 5.7K (joined Oct 2026) | 2026-12-06, 69.5K views, 459 likes, **947 bookmarks** (2.1× likes), 74 replies: "6 Grok bots do the job of a social media manager", 10 repos grouped by job. Format reference only (AI-tools niche, hype opener we won't copy). Passes the filter except views ÷ followers = 12× |
 
 ## Group B filter (from @April_Wangtong): measurable today, no follower history needed
 Search the niche for posts from the last 7–30 days where ALL hold:

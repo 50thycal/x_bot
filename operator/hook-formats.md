@@ -100,6 +100,12 @@ replies. Replies show buzz; bookmarks show value. Treat it as a hypothesis we te
   Every clip and image carries a small "@50th_ETH" watermark, and the profile (bio, banner, pinned post)
   must say what I do in 3 seconds.
 
+**Example that worked (@coolerwave, 2026-12-06):** a list of 10 tools grouped by job ("the scout",
+"the writer", "the editor", "the publisher", "the analyst"), one line each, ending with "Which job would
+you hand to a bot?". 947 bookmarks vs 459 likes. Our version: "the AI team behind my game", one line per
+job (Claude Code and Codex write it, mostly from my iPhone; headless bots playtest it, heatmaps show where it's too
+hard, an AI drafts my X posts and has to ask first). Only list what I actually use. Tag `ranking`.
+
 ## Pre-post checklist (30 s, before every original)
 1. Has this format worked recently for a small account (ideally with bookmarks > likes)?
 2. Are the first 3 lines about the reader, or about me? (Fine if it's an origin post; know which.)
