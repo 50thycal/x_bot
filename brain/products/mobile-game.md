@@ -16,7 +16,7 @@ Source of truth: the `td_cargo_ship` repo (README, docs/design/v3-plan.md). Only
   - A "Map & Convoy Lab": replayable play logs, heatmaps of launches, damage and pickups, and convoy-policy experiments.
   - A Free Play mode to test any weapon or card at any level from any wave.
 - Who it's for: people who like short tactical mobile runs (tower defense, Survivor.io-style roguelites); builders curious how a non-programmer ships a game with AI agents.
-- Assets Grok can reference: in-game screenshots exist; gameplay videos are planned but don't exist yet. Set `needs_media: true` on devlog posts that need a shot.
+- Assets Grok can reference: in-game screenshots exist; first gameplay video posted 2026-12-06 (x.com/i/status/2129611446229123320, pinned). Set `needs_media: true` on devlog posts that need a shot.
 - Call-to-action + where it lives: none yet (no public link). Later: TestFlight playtest sign-up.
 - Milestones coming up: TestFlight build (no date yet). Don't promise dates.
 - Never: describe it as released, invent player counts, reviews or numbers not listed here.
