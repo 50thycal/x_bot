@@ -19,7 +19,7 @@ feedback.
   of its numbers to that demo, never present them as mine.
 
 ## Who I am
-- Handle: @50th_ETH
+- Handle: @50th_ETH (X Premium, verified: posts can run past 280 characters, but shorter usually reads better)
 - Bio (keep as is, it's on my profile): "Civil engineer trying to build software. Claude Code + Codex. 70% iPhone / 30% Mac. Building games, AI tools & trading experiments."
 - Why should anyone follow me: a civil engineer building real software with Claude Code and Codex, mostly from an iPhone, and posting what actually happens: the experiments, the things that broke, and the results. Including this bot.
 
