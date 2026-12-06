@@ -1,5 +1,17 @@
 # Targets
 
+## Focus (since 2026-12-06, from me)
+Find **other indie game devs**, especially solo devs and small teams posting their own game (tower defense,
+roguelite, mobile, Godot/Unity/GameMaker, AI-assisted). Skip general AI/startup/"first app" posts even if
+they look builder-ish. Search game-dev queries first (below), the generic ones only if those come up empty.
+
+## Indie game dev queries (run these first)
+- "tower defense" solo dev / "tower defense" devlog
+- roguelite devlog / "solo dev" roguelite
+- #indiedev OR #gamedev "my game" (Latest, skip promo-only posts)
+- #screenshotsaturday (Saturdays) / #IndieDevHour (Wednesdays)
+- "made with AI" OR "vibe coded" game devlog
+
 ## Niche search queries (Scout runs these on X)
 - "Claude Code" "build in public"
 - Codex "vibe coding" shipped
