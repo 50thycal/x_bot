@@ -81,6 +81,34 @@ The `numbers` pillar. Real costs only.
 - ⚠️ "an X growth bot for under $[X]/month" (Grok collector runs ~$0.60–0.80 per collection)
 - ⚠️ "a mobile game built for under $[X] in AI subscriptions" (needs my real number)
 
+## Make it worth saving (from @April_Wangtong, 2026-12-05)
+Her claim, from her own small account: posts that take off have **bookmarks > likes**, even with few
+replies. Replies show buzz; bookmarks show value. Treat it as a hypothesis we test on our ledger
+(the metrics job already records bookmarks), not a law.
+
+- **Useful beats about-me.** "I made X" sells the drill; "how to get X" gives the hole. Most posts should
+  leave the reader with something they'd hate to lose. Origin/story posts are the exception: they're
+  the pinned post and the occasional "why", not the daily diet.
+- **Saveable shapes:** comparison tables, step-by-step checklists, a chart with a strong contrast,
+  the exact prompt or pipeline, a short how-to clip. Things I have that fit: the bot-playtest setup,
+  launch/damage heatmaps, my Claude Code + Codex from-iPhone workflow, the before/after weapon changes,
+  real costs.
+- **First 3 lines:** lean toward "you" over "I". Challenge a common belief, show a surprising (real)
+  number, or offer a clear result. Keep my voice: no "Stop wasting time!" course-seller tone, no
+  "100 tools you MUST save" bait.
+- **Views → followers:** a post can get 280K views and 11 net follows if nobody can tell who made it.
+  Every clip and image carries a small "@50th_ETH" watermark, and the profile (bio, banner, pinned post)
+  must say what I do in 3 seconds.
+
+## Pre-post checklist (30 s, before every original)
+1. Has this format worked recently for a small account (ideally with bookmarks > likes)?
+2. Are the first 3 lines about the reader, or about me? (Fine if it's an origin post; know which.)
+3. Does the hook challenge a belief, show a real number, or offer something useful?
+4. Does it fit "the kid who wanted to make games, now building them with AI"?
+5. Is there a table, checklist, clip, prompt or number people would hate to lose?
+6. Would I save this, or like it and scroll past?
+7. If it blows up, does the watermark/profile tell a stranger who I am in 3 seconds?
+
 ## Tracking
 Ledger field `features.hook_format` = one of: `pov`, `before-after`, `day-n`, `if-you`, `ranking`,
 `i-did`, `why-do`, `nobody-tells`, `how-to`, `under-price`, `none`.

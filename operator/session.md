@@ -74,7 +74,12 @@ git add ledger && git commit -m "ledger: laptop session <date>" && git pull --re
 ## 7. Wrap up (3 lines)
 What went out (links), what I skipped, and one thing to try next session.
 
-## Weekly (Sundays, or when I ask "how's it going")
-Read `ledger/posts.jsonl` (metrics are refreshed by the metrics Action) and compare by `hook_format`
-and pillar: median impressions, likes + replies, profile clicks. Report the best and worst formats in
+Before showing me any original, run it through the pre-post checklist in `hook-formats.md`.
+
+## Weekly (Mondays, or when I ask "how's it going")
+1. Rules check: did last week's posts and replies follow `RULES.md`, the pillar mix and the checklist?
+   Say plainly where I drifted.
+2. Run the Group B filter in `growth-study.md` for fresh small-account breakouts in the niche.
+3. Read my own numbers (ledger, or my posts' analytics on X) and compare by `hook_format`
+and pillar: median impressions, likes + replies, **bookmarks and the bookmark/like ratio**, profile clicks. Report the best and worst formats in
 plain words. Propose playbook changes only with evidence (≥ 5 posts per group), as a PR to `brain/`.
