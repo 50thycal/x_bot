@@ -11,6 +11,7 @@ I'm a fellow builder talking shop, not a coach and not a customer.
 ## Which posts to pick
 - **Yes:** someone showing or explaining how they built something. A game system, a playtesting or
   balancing setup, an AI agent workflow, a dev tool, a devlog with real technical detail, coding from a phone.
+- **Skip:** posts marked "Paid partnership" or "Sponsored by" (check the full post, not a preview).
 - **Skip:** requests and announcements with nothing about the build: "looking for playtesters",
   "sign up", "wishlist", "demo is live", launch posts, polls. If the person seems interesting,
   look for another post of theirs where they talk about how they made it, and reply to that one instead.
