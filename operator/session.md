@@ -38,10 +38,10 @@ ORIGINALS
 REPLIES
 2. @author · <post url> · why: <one line>
    "<exact reply>"
-LIKES (one yes covers the list): <urls>
-FOLLOWS (one yes covers the list): @a, @b — why each
+ALREADY DONE (standing approval): likes <n> (@a, @b…), follows <n> (@c — why)
 ```
-Wait for my answer. Only do what I approved, with the exact text approved.
+Do the likes/follows first (RULES.md rule 3), then send this one message. Wait for my answer on
+originals and replies. Only post what I approved, with the exact text approved.
 
 ## 5. Do it
 - Post originals from `x.com/compose/post` (attach media if approved). After posting, open my profile,
