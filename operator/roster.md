@@ -14,18 +14,18 @@ change, and note what we learned. Followers are as seen on X on the date noted. 
 | Account | Followers | F | Game / angle | Notes |
 |---|---|---|---|---|
 | @bzltl | 199 | F (2026-12-06) | Sporestorm, watercolor TD, Godot, no fixed lanes | Same genre. Replied 2026-12-06 |
-| @pandaDevHQ | 430 | | Solo dev, "evenings after work" | One breakout post (3.6K likes): our exact story angle |
-| @fuzzwaa | 424 | | Designer vibe-coding his first mobile game | One breakout post (2.3K likes) |
+| @pandaDevHQ | 430 | F (2026-12-07) | Solo dev, "evenings after work" | One breakout post (3.6K likes): our exact story angle |
+| @fuzzwaa | 424 | F (2026-12-07) | Designer vibe-coding his first mobile game | One breakout post (2.3K likes) |
 
 ## Tier 2: Breakouts
 | Account | Followers | F | Game / angle | Notes |
 |---|---|---|---|---|
 | @adredev | 2.7K | F (2026-12-07) | A Weird Village (Steam), god game prototype | Explains systems in posts; 80K-view post on 2026-12-03. Replied 2026-12-07 |
-| @OptimaArchGames | 4.4K | | Slotbound, first game, AI-built | Joined Mar 2026, reported ~$1.33M. Study his early posts |
+| @OptimaArchGames | 4.4K | F (2026-12-07) | Slotbound, first game, AI-built | Joined Mar 2026, reported ~$1.33M. Study his early posts |
 | @bigbropatchwork | 1.8K | | Solo, openly ~30% AI, on Steam | |
-| @whaledevstudios | 2.5K | | Indie devlogs | To check |
+| @whaledevstudios | 2.5K | F (2026-12-07) | Indie devlogs | To check |
 | @NicolasZu | 9.5K | | Makes games with AI, shares tips | |
-| @_chuckyc | 12.1K | | Indie iOS dev making a game | Closest platform match (iPhone) |
+| @_chuckyc | 12.1K | F (2026-12-07) | Indie iOS dev making a game | Closest platform match (iPhone) |
 | @ArfhisTheWizard | 16.5K | | "Colorblind dev who makes games in a gym" | Personal-constraint hook like mine. Hit 10K in Jan 2026 |
 
 ## Tier 3: Gold standard
